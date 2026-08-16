@@ -1,3 +1,5 @@
+<img width="1280" height="720" alt="banner1" src="https://github.com/user-attachments/assets/dd7dd623-ee17-451a-9846-85067b2d5d77" />
+
 Synthetic Glass & Transparent Packaging Dataset (YOLO BBox + Segment)
 
 A photorealistic synthetic dataset engineered for computer vision models struggling with transparent materials, specular highlights, and surface refractions under harsh lighting conditions.
