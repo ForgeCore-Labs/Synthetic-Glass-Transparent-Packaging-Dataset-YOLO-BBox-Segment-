@@ -49,7 +49,7 @@ To fine-tune or evaluate your models on the complete dataset, access the full pa
 ```text
 .
 ├── data/
-│   ├── images/          # Sample 1024x1024 JPEG renders
+│   ├── images/          # Sample 1024x1024 PNG renders
 │   ├── labels_box/      # YOLO format bounding box annotations (.txt)
 │   └── labels_segment/  # YOLO format instance segmentation polygons (.txt)
 ├── src/
@@ -60,9 +60,10 @@ To fine-tune or evaluate your models on the complete dataset, access the full pa
 ## Applications
 
 This synthetic glass object detection dataset can be used for:
-- transparent object dataset
-- glass dataset
-- segmentation dataset
-- glass object detection
-- robotics dataset
 
+- Transparent object detection
+- Glass and transparent packaging detection
+- YOLO object detection
+- Instance segmentation
+- Synthetic-to-real computer vision experiments
+- Robotics and 3D vision research
