@@ -1,6 +1,14 @@
 <img width="1280" height="720" alt="banner1" src="https://github.com/user-attachments/assets/dd7dd623-ee17-451a-9846-85067b2d5d77" />
 ## Dataset at a Glance
+# Transparent Glass & Synthetic Optical Benchmark
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=aKlNZl4Qsro">
+    <img src="https://img.youtube.com/vi/aKlNZl4Qsro/maxresdefault.jpg" alt="Why Vision Models Fail on Glass Benchmark Video" width="100%">
+  </a>
+</p>
+
+> **Video Breakdown:** See why Segment Anything (SAM) over-segments path-traced caustics and how zero-noise synthetic ground truth enables precise evaluation.
 | Property | Details |
 |---|---|
 | Dataset type | Synthetic computer vision dataset |
